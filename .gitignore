@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Re-download with: yt-dlp -o "data/source.%(ext)s" <youtube-url>
+data/source.webm
